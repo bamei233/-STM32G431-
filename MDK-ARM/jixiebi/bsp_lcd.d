@@ -1,0 +1,36 @@
+jixiebi\bsp_lcd.o: ..\Core\Src\bsp_lcd.c
+jixiebi\bsp_lcd.o: ../Core/Inc/lcd.h
+jixiebi\bsp_lcd.o: ../Core/Inc/main.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h
+jixiebi\bsp_lcd.o: ../Core/Inc/stm32g4xx_hal_conf.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_def.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g4xx.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Device/ST/STM32G4xx/Include/stm32g431xx.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Include/core_cm4.h
+jixiebi\bsp_lcd.o: A:\keil 51\ARM\ARMCC\Bin\..\include\stdint.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Include/cmsis_version.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+jixiebi\bsp_lcd.o: ../Drivers/CMSIS/Device/ST/STM32G4xx/Include/system_stm32g4xx.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+jixiebi\bsp_lcd.o: A:\keil 51\ARM\ARMCC\Bin\..\include\stddef.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_rcc_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_gpio_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_dma_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_cortex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_exti.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_flash_ramfunc.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_pwr_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_tim_ex.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart.h
+jixiebi\bsp_lcd.o: ../Drivers/STM32G4xx_HAL_Driver/Inc/stm32g4xx_hal_uart_ex.h
+jixiebi\bsp_lcd.o: ../Core/Inc/fonts.h
